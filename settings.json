@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "ORVYTHMC",
+    "username": "Epstein Bot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "orvythmc.sadhost.com",
-    "port": 27778,
-    "version": "1.20.1",
+    "ip": "9loucosAnarquia.aternos.me",
+    "port": 62943,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
